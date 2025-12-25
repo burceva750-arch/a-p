@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            max-width: 700px;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            margin: 20px auto;
+            padding: 20px;
+            border: 2px solid green;
+            background-color: rgb(232, 237, 232);
+            border-radius: 15px;
+        }
+        fieldset {
+            padding: 20px;
+            border: 2px solid green;
+            margin-bottom: 20px;
+            border-radius: 15px;
+        }
+        legend {
+            font-weight: bold;
+            color: green;
+        }
+        input[type="text"], input[type="email"], select {
+            width: 80%;
+            padding: 10px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            border: 1px solid green;
+            border-radius: 15px;
+        }
+        button{
+            padding: 10px 15px;
+            background-color: green;
+            color: aliceblue;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            margin-right: 10px;
+        }
+        button :hover{
+            background-color: blue;
+        }
+        .my.class{
+            font-size: larger;
+        }
+        #part1{
+            background-color: bisque;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        div p {color: green;}
+        ul > li {list-style: none;}
+    h2 + p {font-size: smaller;}
+        </style>
+    </head>
+    <body>
+        <form action="/submit.form" method="post" autocomplete="on">
+            <fieldset>
+                <legend>Личные данные</legend>
+            <label for="name">Имя:</label>
+                <input 
+                type="text"
+                id="name"
+                name="name"
+                required><br>
+                <label for="email">Email:</label>
+                <input 
+                type="email"
+                id="name"
+                name="name"
+                required><br>
+            </fieldset>
+            <fieldset>
+                <legend>Адрес и способ доставки</legend>
+                <label for="delivery-address">Способ доставки:</label>
+            <select name="delivery-address" id="delivery-address">
+                    <option value="courier">Курьером</option>
+                    <option value="mail">Почтой</option>
+                    <option value="pickup">В пункте доставки</option>
+            </select>
+            </fieldset>
+            <button type="submit">Отправить</button>
+            <button type="reset">Очистить</button>
+    </form>
+        <p class="my-class">привет</p>
+        <div id="part1"></div>
+</body>
+</html>
